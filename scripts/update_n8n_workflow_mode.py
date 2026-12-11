@@ -34,7 +34,7 @@ def load_credentials() -> tuple[str, str]:
             continue
         k, v = line.split("=", 1)
         env[k.strip()] = v.strip()
-    email = env.get("N8N_BASIC_AUTH_USER") or env.get("N8N_USER") or "admin@bigdata.local"
+    email = env.get("N8N_BASIC_AUTH_USER") or env.get("N8N_USER") or ""
     password = env.get("N8N_BASIC_AUTH_PASSWORD") or env.get("N8N_PASSWORD") or ""
     return email, password
 
@@ -48,8 +48,8 @@ def unwrap(body: dict) -> dict:
 
 def main() -> int:
     email, password = load_credentials()
-    if not password:
-        print("GAGAL: N8N_BASIC_AUTH_PASSWORD kosong di .env")
+    if not email or not password:
+        print("GAGAL: N8N_BASIC_AUTH_USER / N8N_BASIC_AUTH_PASSWORD kosong di .env")
         return 1
     print(f"n8n login sebagai: {email}")
 
