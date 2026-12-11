@@ -173,8 +173,8 @@ Lalu buka **`Dashboard_RS_Surabaya.pbip`** dengan Power BI Desktop:
 
 | Halaman | Isi |
 |---|---|
-| 1. Ringkasan Eksekutif | KPI total ulasan, NSS, jumlah positif/negatif, donut sentimen, bar NSS per RS, slicer kecamatan/tipe/aspek |
-| 2. Akar Masalah | KPI rata-rata rating, bar jumlah & skor per aspek, tabel ranking aspek |
+| 1. Ringkasan Eksekutif | 4 KPI (total ulasan, NSS, positif, negatif), donut sentimen, bar NSS per RS, slicer kecamatan/tipe/aspek |
+| 2. Akar Masalah | KPI rata-rata rating & jumlah negatif, bar jumlah per aspek, bar skor per aspek, tabel ranking aspek |
 | 3. Detail Ulasan | KPI total & rata-rata bintang, slicer RS/sentimen, tabel ulasan lengkap |
 
 ### Langkah 10 — Verifikasi end-to-end
